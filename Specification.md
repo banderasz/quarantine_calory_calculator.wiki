@@ -1,5 +1,5 @@
 ## Fogalmak:
-* Étel, amelyek önmagábann, vagy más ételekkel együtt receptet alkotva elfogyasztása kerülhet. Tulajdonságai: kalória, fehérje, zsír, szénhidrát és folyadék tartalma 100 grammban, étel neve ami egyedi id.
+* Étel, amelyek önmagábann, vagy más ételekkel együtt receptet alkotva elfogyasztása kerülhet. Tulajdonságai: kalória, fehérje, zsír, szénhidrát, rost, cukor és folyadék tartalma 100 grammban, étel neve ami egyedi id.
 * Recept, ételek összessége, amely elfogyasztásra kerülhet. Tulajdonságai: recept neve, ami egyedi id.
 * Ember: egy egyén, aki fogyaszt és egy háztartáshoz tartoik. Tulajdonságai: Egyedi id, név, magasság, súly, nem, életmód fajtája (ülő, mozgó, sportoló)
 
@@ -12,7 +12,7 @@
 * Ételek hozzáadása a háztartáshoz (bevásárlás)
 * Fogyasztás felvitele, egy ember elfogyaszt egy ételt/receptnek megfelelő ételeket a háztartásból
 * Értesítés a napi folyadék és tápanyag bevitelről
-* Tartalék számítása a háztartás tagjai számára
+* Tartalék számítása a háztartás tagjai számára (kalória elegendő 7 napra)
 
 ## Adatbázis tervezése
 * Food
@@ -21,6 +21,8 @@
   * fat
   * carbohydrate
   * water
+  * fiber
+  * sugar
 * Recipe
   * name (unique)
   * description
