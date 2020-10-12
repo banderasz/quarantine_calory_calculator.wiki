@@ -1,6 +1,6 @@
 ## Fogalmak:
-* étel, amelyek önmagábann, vagy más ételekkel együtt receptet alkotva elfogyasztása kerülhet. Tulajdonságai: kalória, fehérje, zsír, szénhidrát és folyadék tartalma 100 grammban, étel neve ami egyedi id.
-* recept, ételek összessége, amely elfogyasztásra kerülhet. Tulajdonságai: recept neve, ami egyedi id.
+* Étel, amelyek önmagábann, vagy más ételekkel együtt receptet alkotva elfogyasztása kerülhet. Tulajdonságai: kalória, fehérje, zsír, szénhidrát és folyadék tartalma 100 grammban, étel neve ami egyedi id.
+* Recept, ételek összessége, amely elfogyasztásra kerülhet. Tulajdonságai: recept neve, ami egyedi id.
 * Ember: egy egyén, aki fogyaszt és egy háztartáshoz tartoik. Tulajdonságai: Egyedi id, név, magasság, súly, nem, életmód fajtája (ülő, mozgó, sportoló)
 
 
@@ -27,6 +27,7 @@
   * recipe_name (foreign_key)
   * food_name (foreign_key)
   * amount
+  * description
 * People
   * id
   * name
