@@ -24,7 +24,7 @@
 * Recipe
   * name (unique)
   * description
-  * type
+  * type (optional)
 * Ingredients
   * recipe_name (foreign_key)
   * food_name (foreign_key)
