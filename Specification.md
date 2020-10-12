@@ -23,11 +23,12 @@
   * water
 * Recipe
   * name (unique)
+  * description
+  * type
 * Ingredients
   * recipe_name (foreign_key)
   * food_name (foreign_key)
   * amount
-  * description
 * People
   * id
   * name
