@@ -16,7 +16,8 @@
 
 ## Adatbázis tervezése
 * Food
-  * name (unique)
+  * id
+  * name
   * protein
   * fat
   * carbohydrate
@@ -31,7 +32,7 @@
   * recipe_name (foreign_key)
   * food_name (foreign_key)
   * amount
-* People
+* User
   * id
   * name
   * weight
